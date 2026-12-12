@@ -23,3 +23,6 @@ This project focuses on analyzing a dataset of 50,000 food delivery orders to ev
 
 ## 📷 Dashboard Preview
 ![Dashboard](Screenshot%202026-12-12%20132019.png)
+## 🎥 Dashboard Demo Video
+Click the link below to watch the live interaction of the Power BI Dashboard:
+👉 **[Watch Demo Video Here](https://drive.google.com/file/d/11wb1IkN52qdU2lLrD3YrWmKHgmeGaBYk/view?usp=drive_link)**
